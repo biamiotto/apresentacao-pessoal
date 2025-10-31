@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Indie+Flower&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Spectral", serif;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+header {
+  background-color: rgb(243, 147, 195);
+  color: rgb(255, 255, 255);
+  padding: 60px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+main {
+  flex: 1;
+  padding: 48px 38px;
+  width: 100%;
+  background-color: rgb(245, 192, 236);
+}
+
+section {
+  display: block;
+  background-color: rgb(243, 238, 241);
+  width: 80%;
+  margin: 0 auto 30px auto;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+#titulo-sobre-mim,
+#titulo-hobbies {
+  font-size: 25px;
+  border-bottom: 2px solid rgb(231, 115, 225);
+  margin-bottom: 10px;
+}
+
+.texto-sobre-mim {
+  font-size: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+li {
+    background-color: rgb(243, 147, 195);
+    padding: 12px;
+    border-left: 4px solid rgb(230, 66, 148);
+    font-size: 16px;
+    min-width: 200px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+li:hover {
+  background-color: #e776d8;
+  transform: translateY(-4px);
+}
+
+#contato h2 {
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#contato p {
+  text-align: center;
+  font-size: 20px;
+}
+
+#contato a {
+  color: rgb(241, 111, 176);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  margin: 0 0.5rem;
+  border: 2px solid rgb(241, 111, 176);
+  border-radius: 25px;
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+#contato a:hover {
+  background-color: rgb(241, 111, 176);
+  color: aliceblue;
+  transform: translateY(-3px);
+}
+
+#tema {
+  text-align: center;
+}
+
+#titulo {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: rgb(241, 118, 180);
+  color: rgb(250, 250, 250);
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 10px;
+}
+
+button:active {
+    background-color: #f58ed2;
+    transform: scale(0.97);
+}
+
+button:hover {
+  background-color: #ec60d9;
+}
+
+footer {
+  background-color: rgb(243, 147, 195);
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+}
+
+footer p {
+  font-size: 17px;
+}
+
+body.claro {
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+body.escuro {
+  background-color: #121212;
+  color: #f2f2f2;
+}
+
+body.escuro header {
+  background-color: #2c2c2c;
+  color: #ff8bd9;
+}
+
+body.escuro main {
+  background-color: #1d1d1d;
+}
+
+body.escuro section {
+  background-color: #2a2a2a;
+}
+
+body.escuro footer {
+  background-color: #2c2c2c;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 40px 20px;
+  }
+
+  main {
+    padding: 20px 20px;
+  }
+
+  section {
+    width: 90%;
+    padding: 20px;
+  }
+
+  ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  li {
+    min-width: 100%;
+  }
+
+  #contato h2 {
+    font-size: 22px;
+  }
+
+  #contato p {
+    font-size: 18px;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  header p {
+    font-size: 14px;
+  }
+
+  #titulo-sobre-mim,
+  #titulo-hobbies {
+    font-size: 20px;
+  }
+
+  .texto-sobre-mim {
+    font-size: 18px;
+  }
+
+  li {
+    font-size: 14px;
+  }
+
+  #contato a {
+    padding: 0.3rem 0.8rem;
+  }
+}
